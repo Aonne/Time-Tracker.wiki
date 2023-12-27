@@ -1,4 +1,3 @@
-What each script is looking for.
 
 * Battlenet
   *  Will search for any .log files in ```Local\Battle.net\Logs```
